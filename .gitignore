@@ -1,0 +1,211 @@
+# ┌─────────────────────────────────────────────────────────────┐
+# │                    Common ignores                           │
+# └─────────────────────────────────────────────────────────────┘
+
+# OS / editors / IDEs
+.DS_Store
+Thumbs.db
+*.suo
+*.user
+*.sln.docstates
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+*.log
+
+# Build / dist / output folders
+dist/
+build/
+out/
+output/
+target/
+bin/
+obj/
+coverage/
+coverage.lcov
+.nyc_output/
+.next/
+nuxt/
+.output/
+.svelte-kit/
+storybook-static/
+playwright-report/
+test-results/
+docs/.vitepress/dist/
+docs/.vuepress/dist/
+
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+vendor/
+packages/
+.pnp/
+.pnp.js
+
+# Package manager lock files you usually DON'T want to commit
+# (uncomment the ones you actually want to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+# bun.lockb
+# deno.lock
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+.envrc
+.direnv/
+*.pem
+*.key
+*.cert
+*.pfx
+credentials.json
+service-account.json
+
+# Testing / coverage
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+.playwright/
+__snapshots__/
+htmlcov/
+.coverage
+.coverage.*
+.cache/
+tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# Language-specific
+# ────────────────────────────────────────────────
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.pdm-python
+.pdm-build/
+
+# JavaScript / TypeScript / Frontend
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.lasso/
+.eslintcache
+.stylelintcache
+.prettiercache
+.firebase/
+*.tsbuildinfo
+*.d.ts.map
+
+# Rust
+Cargo.lock    # ← comment out if you want to commit it
+target-debug/
+target-release/
+
+# Go
+go.work
+vendor/
+
+# Java / Kotlin / Scala / Gradle
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+*.classpath
+*.project
+*.settings/
+
+# .NET / C#
+*.csproj.user
+*.userprefs
+*.user
+*.suo
+*.user
+[Tt]est[Rr]esult*/
+*.vs/
+*.vscode/
+*.sln.iml
+
+# Mobile / Flutter / React Native
+*.keystore
+*.jks
+*.apk
+*.ipa
+*.aab
+*.xcworkspace/
+*.xcodeproj/project.xcworkspace/
+*.moved-aside
+Pods/
+DerivedData/
+Flutter/App.framework
+Flutter/Flutter.framework
+Flutter/flutter_export_environment.sh
+.dart_tool/
+.packages
+build/
+ios/.generated/
+
+# Databases / ORMs
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.sqlite-wal
+*.sqlite-shm
+
+# Docker / containers
+.docker/
+docker-compose.override.yml
+
+# Cloud / deployment
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+.serverless/
+.vercel/
+.netlify/
+.output_git_keep
+
+# Misc common tools
+*.bak
+*.backup
+*.orig
+*.rej
+*.sublime-*
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.fleet/
+.devcontainer/
+
+# You can add project-specific patterns below
+# e.g.:
+# /private/
+# /secrets/
+# /experiments/
+# my-special-folder/
