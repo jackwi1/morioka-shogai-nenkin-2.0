@@ -1,0 +1,7 @@
+.main-pension {
+    @include center;
+    background-image: url('../assets/back-2.webp');
+    background-size: 100% 100%;           // full width, auto height
+    background-repeat: no-repeat;
+    padding-bottom: 15rem;
+}

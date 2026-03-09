@@ -1,0 +1,7 @@
+.main-contact {
+    @include center;
+    background-image: url('../assets/back-5.png');
+    background-size: 100% 100%;           // full width, auto height
+    background-repeat: no-repeat;
+    padding-bottom: 15rem;
+}

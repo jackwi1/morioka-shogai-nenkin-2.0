@@ -1,0 +1,113 @@
+.footer {
+    background-color: $beige-light;
+}
+
+
+.office-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;             // space between left and right
+  max-width: 87%;       // typical card-like width - adjust as needed
+  margin: 1.5rem auto;
+  font-family: $font-family-title;
+  font-size: 1.5rem;
+  color: $warm-brown;
+  line-height: 1.7;
+}
+
+.office-info__address {
+    flex: 1;
+    text-align: left;
+    font-style: normal;
+
+  br {
+    margin-bottom: 0.4em;
+  }
+
+  strong,
+  b {
+    font-weight: bold;
+  }
+
+  a {
+    color: #0066cc;
+    text-decoration: underline;
+
+    &:hover {
+      color: #004080;
+    }
+  }
+}
+
+.office-info__note {
+  background-color: #e8f5e9; // light mint-green (common in Japanese gentle design)
+  border: 2px solid #81c784; // little darker green border
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  font-size: 1.5rem;
+
+  strong {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+    color: #2e7d32;
+  }
+
+  // Optional: car icon simulation (if no real icon image is used)
+  // You can replace this with an <img> or font-awesome if available
+  &::before {
+    content: "🚗";           // unicode car emoji (or use font icon)
+    display: block;
+    font-size: 2.4rem;
+    margin: 0 auto 0.6rem;
+    line-height: 1;
+  }
+
+
+  // If you have a real car icon image instead, you can do:
+  // background: url("path/to/car-icon.svg") center top no-repeat;
+  // padding-top: 3.5rem;
+  // background-size: 48px auto;
+}
+
+// Responsive adjustment (for smaller screens)
+@media (max-width: 1024px) {
+  .office-info {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .office-info__note {
+    flex: none;
+    width: 100%;
+    margin: 1.5rem auto 0;
+  }
+}
+
+
+.footer-copyright {
+    padding: 2.5rem 1rem 2rem;     // generous top/bottom space
+    text-align: center;
+    font-family: $font-family-title;
+    color: $warm-brown;
+    background-color: $beige-light;
+}
+
+.footer-copyright__text {
+  font-size: 1rem;           // ≈13px — typical small size for footers
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: #333;
+      text-decoration: underline;
+    }
+  }
+}

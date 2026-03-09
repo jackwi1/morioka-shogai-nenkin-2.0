@@ -1,0 +1,126 @@
+.inquiry-form {
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  @media (min-width: 1024px) {
+    width: 78%;
+  }
+}
+
+.inquiry-form__section {
+  margin-bottom: 2.4rem;
+
+  &--address,
+  &--contact {
+    margin-bottom: 2.8rem;
+  }
+
+  &--privacy {
+    margin-bottom: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+  }
+}
+
+.inquiry-form__field {
+  margin-bottom: 1.3rem;
+
+  &--inline {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+
+    @media (max-width: 640px) {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+  }
+
+  &--block {
+    display: block;
+  }
+
+  &--postal { flex: 0 0 180px; min-width: 160px; }
+  &--prefecture { flex: 1; min-width: 220px; }
+}
+
+.inquiry-form__field-group {
+  display: flex;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    gap: 1.3rem;
+  }
+}
+
+.inquiry-form__label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #333;
+  white-space: nowrap;
+  min-width: 140px;           /* ← adjust this to control label width */
+  flex-shrink: 0;
+}
+
+.inquiry-form__required {
+  color: #d32f2f;
+  font-size: 0.8rem;
+  margin-left: 0.4rem;
+  vertical-align: super;
+}
+
+.inquiry-form__input,
+.inquiry-form__select,
+.inquiry-form__textarea {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.72rem 1rem;
+  border: 1px solid #ccc;
+  /* removed border-radius */
+  font-size: 1rem;
+  transition: border-color 0.2s;
+
+  &:focus {
+    outline: none;
+    border-color: #1976d2;
+    box-shadow: 0 0 0 3px rgba(25, 118, 210, 0.12);
+  }
+
+  &::placeholder {
+    color: #aaa;
+  }
+}
+
+.inquiry-form__textarea {
+  min-height: 130px;
+  resize: vertical;
+  /* no border-radius */
+}
+
+.inquiry-form__submit {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  margin: 2rem auto 0;
+  padding: 1rem;
+  background: #1976d2;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  /* removed border-radius */
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover { background: #1565c0; }
+  &:active  { background: #0d47a1; }
+}
+
+/* Rest remains mostly the same (privacy, checkbox, etc.) */

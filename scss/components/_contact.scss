@@ -1,0 +1,37 @@
+
+.contact {
+    background-color: $taupe-light;
+    width: 100%;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: $font-family-title;
+
+    &__lead {
+        font-size: $font-size-lg;
+        line-height: 1.55;
+        margin: 0 0 48px;
+        color: $warm-brown;
+        font-weight: 500;
+
+        br {
+        content: "";
+        display: block;
+        margin: 0.4em 0;
+        }
+    }
+    &__btns {
+            margin-bottom: 2rem;
+    }
+    &__phone {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+    }
+    &__number {
+        font-size: $font-size-lg;
+        font-family: $font-family-title;
+    }
+}
+

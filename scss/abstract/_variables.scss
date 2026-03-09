@@ -1,0 +1,51 @@
+
+// === Core brand / UI colors (most frequently used) ===
+$beige-sand:        #BAA272;    // warm light sand / tan – backgrounds, cards, subtle base
+$blue-medium:       #729ABA;    // soft mid blue – primary buttons, links, headers
+$green-fresh:       #A1BA72;    // muted olive-lime green – success, positive actions
+$red-soft:          #BA7273;    // dusty rose / soft red – alerts, errors, warnings
+$beige-warm:        #BA8472;    // warmer peach-beige – accents, hover states
+$cream-light:       #FFF9EF;    // very light cream – main page background, high-key areas
+$taupe-light:       #EBE1D2;    // warm light gray-beige – secondary backgrounds, borders
+$green-dark:        #327C49;    // deep forest green – strong success/positive
+$teal-dark:         #327C7D;    // deep teal/cyan – info, secondary actions
+$orange-gold:       #EA9A1A;    // vivid gold-orange – warnings, highlights, attention
+$blue-deep:         #3272BA;    // richer navy-blue – strong primary in some contexts
+$green-vivid:       #1BA672;
+$beige-light:       #FBF0DF;
+$warm-brown:        #8b6950;     // warm brown – accent text, highlights
+$dark-brown:        #6F4B31;     // dark brown – strong accents, headings
+$orange-dark:       #EE8257;     // dark orange – strong accents, highlights
+// Fonts
+// ── Font Families ───────────────────────────────────────────────────────────
+$font-family-base:    "Mplus 1p", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+$font-family-heading: "Kaisei Opti", "Shippori Mincho B1", "Noto Serif JP", serif;
+$font-family-accent:   "Shippori Mincho B1", "Mplus 1p", serif;
+$font-family-title: "Noto Sans JP", "Mplus 1p", sans-serif;
+
+// ── Font Weights ────────────────────────────────────────────────────────────
+$font-weight-light:   300;
+$font-weight-regular: 400;
+$font-weight-medium:  500;
+$font-weight-semi-bold: 600;
+$font-weight-bold:    700;
+
+// ── Font Colors ─────────────────────────────────────────────────────────
+$font-color-primary:  $warm-brown;       // dark charcoal – main text color
+$font-color-secondary: white;       // medium gray – secondary text, captions
+
+
+$font-size-sm:   clamp(0.75rem,   0.25rem  + 1.320vw, 1.375rem);  // 12px → 22px
+$font-size-base: clamp(1rem,      0.4rem   + 2.160vw, 2.250rem);  // 16px → 36px
+$font-size-md:   clamp(1.125rem,  0.475rem + 2.400vw, 2.500rem);  // 18px → 40px
+$font-size-lg:   clamp(1.375rem,  0.625rem + 2.875vw, 3.000rem);  // 22px → 48px
+$font-size-xl:   clamp(1.75rem,   0.85rem  + 3.850vw, 4.000rem);  // 28px → 64px
+$font-size-2xl:  clamp(2.5rem,    1.025rem + 6.775vw, 6.000rem);  // 40px → 96px
+
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 0.75rem;
+$spacing-lg: 1rem;
+$spacing-xl: 1.5rem;
+$spacing-2xl: 2.125rem;
+$spacing-3xl: 3rem;

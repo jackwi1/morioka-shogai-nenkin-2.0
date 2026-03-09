@@ -1,0 +1,6 @@
+.main-home {
+    @include center;
+    background-image: url('../assets/back-1.png');
+    background-size: 100% 100%;           // full width, auto height
+    background-repeat: no-repeat;
+}

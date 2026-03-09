@@ -1,0 +1,102 @@
+
+// =============================================
+//   Navigation
+// =============================================
+.nav {
+  width: 100%;
+  border-top: 1px solid #ddd;
+}
+
+.nav__toggle {
+  display: none;                              // pcでは非表示
+  
+  @media (max-width: 768px) {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 40px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1100;
+    
+    .nav__bar {
+      display: block;
+      width: 32px;
+      height: 4px;
+      background: #333;
+      border-radius: 2px;
+      margin: 6px auto;
+      transition: all 0.3s;
+      
+      &:nth-child(1) { transform-origin: left; }
+      &:nth-child(3) { transform-origin: left; }
+    }
+    
+    &[aria-expanded="true"] {
+      .nav__bar:nth-child(1) { transform: rotate(40deg) translate(0px, 0px); }
+      .nav__bar:nth-child(2) { opacity: 0; }
+      .nav__bar:nth-child(3) { transform: rotate(-40deg) translate(0px, -0px); }
+    }
+  }
+}
+
+.nav__list {
+  list-style: none;
+  color: white;
+  display: flex;
+  justify-content: center;
+  background: $warm-brown;
+
+  
+  @media (max-width: 768px) {
+    display: none;
+    flex-direction: column;
+    background: white;
+    
+    &.active {
+      display: flex;
+    }
+  }
+}
+
+.nav__item {
+  flex: 1;
+  text-align: center;
+  &:not(:first-child) {
+    border:0px solid white;
+    border-left-width: 1px;
+  }
+
+  @media (max-width: 768px) {
+    max-width: none;
+    &:not(:first-child) {
+    border-left-width: 0px;
+    }
+  }
+}
+
+
+.nav__link {
+  display: block;
+  color: white;
+  background-color: $dark-brown;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-size: $font-size-sm;
+  
+
+  &:hover,
+  &:focus {
+    background: #e6f0ff;
+    color: #0066cc;
+  }
+
+  @media (max-width: 768px) {
+    padding: 18px;
+    font-size: 1.1rem;
+  }
+}

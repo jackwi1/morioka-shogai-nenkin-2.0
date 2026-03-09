@@ -1,0 +1,37 @@
+// Mobile First Approach
+$breakpoint-mobile: 320px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-large: 1440px;
+$breakpoint-xlarge: 1920px;
+
+// Mixins for easier use
+@mixin media-mobile {
+    @media (min-width: $breakpoint-mobile) {
+        @content;
+    }
+}
+
+@mixin media-tablet {
+    @media (min-width: $breakpoint-tablet) {
+        @content;
+    }
+}
+
+@mixin media-desktop {
+    @media (min-width: $breakpoint-desktop) {
+        @content;
+    }
+}
+
+@mixin media-large {
+    @media (min-width: $breakpoint-large) {
+        @content;
+    }
+}
+
+@mixin media-xlarge {
+    @media (min-width: $breakpoint-xlarge) {
+        @content;
+    }
+}
